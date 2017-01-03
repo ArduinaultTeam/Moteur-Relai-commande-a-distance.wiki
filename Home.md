@@ -4,10 +4,22 @@
 
 ### Description du projet
 
+Le but de ce projet est de s'initier à de nombreuses technos.
+Pas de but précis de projet.
+
 #### Voici l'état d'avancement du projet : 
-- [ ] Blablabla
-- [ ] Douleur
+- [ ] Explication des entrées/sorties
+- [ ] Le relai / moteur
+- [ ] Le pont en H : l293D ou l9110S
+- [ ] Le Wifi : point d'accès, client, serveur
+- [ ] Les requêtes
+- [ ] Le traitement atomique / buffer / sécurité
+- [ ] L'android
 
 #### Construction du projet : 
+
+Chaque étape du projet se construit de la façon suivante : 
+1 session théorique pour expliquer les notions (avec un peu de pratique)
+1 session de pratique ou chacun peut expérimenter de son côté
 
 #### Lien vers les formations des différentes technos
