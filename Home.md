@@ -23,3 +23,9 @@ Chaque étape du projet se construit de la façon suivante :
 1 session de pratique ou chacun peut expérimenter de son côté
 
 #### Lien vers les formations des différentes technos
+
+### Résumé des différentes sessions : 
+
+#### 16/01/2017 : 
+Début du projet feux tricolore
+Concepts étudiés : Entrées/Sorties, variables, structure générale d'un programme.
