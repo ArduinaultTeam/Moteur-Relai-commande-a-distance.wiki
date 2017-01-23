@@ -28,4 +28,5 @@ Chaque étape du projet se construit de la façon suivante :
 
 #### 16/01/2017 : 
 Début du projet feux tricolore
+
 Concepts étudiés : Entrées/Sorties, variables, structure générale d'un programme.
