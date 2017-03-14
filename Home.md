@@ -31,3 +31,12 @@ Chaque étape du projet se construit de la façon suivante :
 Début du projet feux tricolore
 
 Concepts étudiés : Entrées/Sorties, variables, structure générale d'un programme.
+
+#### 14/03/2017 : 
+Début de la radiofréquence
+
+Concepts étudiés : simplex, half-duplex, full duplex.
+Résumé : 
+- Comprendre de quoi a besoin la communication RF
+- La bibliothèque à utiliser
+- Les variables nécessaires
