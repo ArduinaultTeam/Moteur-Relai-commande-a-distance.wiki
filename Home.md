@@ -9,6 +9,7 @@ Pas de but précis de projet.
 
 #### Voici l'état d'avancement du projet : 
 - [ ] Explication des entrées/sorties
+- [ ] Le module de radiofréquence nRF24l01+
 - [ ] Le relai / moteur
 - [ ] Le pont en H : l293D ou l9110S
 - [ ] Le Wifi : point d'accès, client, serveur
