@@ -36,6 +36,7 @@ Concepts étudiés : Entrées/Sorties, variables, structure générale d'un prog
 Début de la radiofréquence
 
 Concepts étudiés : simplex, half-duplex, full duplex.
+
 Résumé : 
 - Comprendre de quoi a besoin la communication RF
 - La bibliothèque à utiliser
